@@ -8,7 +8,7 @@
 
 
 ■ 準備（初回だけ・5分）
-  1. https://script.google.com/home を開く（art-times@smilesbase.com でログイン）
+  1. https://script.google.com/home を開く（会社の Google アカウントでログイン）
   2. 左上「新しいプロジェクト」をクリック
   3. 出てきた コード.gs の中身を全部消す
   4. C:\Users\OWNER\ドライブ整理\ドライブ整理.gs の中身を全部コピーして貼り付け
